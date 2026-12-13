@@ -45,7 +45,7 @@ kontrol edin.
 - [x] Mağaza görselleri web önizlemede kontrol edildi
 - [x] Kategori: **Araçlar** (alternatif: Haritalar ve Navigasyon)
 - [ ] Etiketler: yakıt, benzin, motorin, LPG, akaryakıt, fiyat
-- [ ] İletişim e-postası
+- [x] İletişim e-postası: `dmkndemirkan@gmail.com`
 - [x] Gizlilik politikası URL'si:
   <https://demirkan-lab.github.io/yakitbul-privacy/privacy-policy.html>
 
