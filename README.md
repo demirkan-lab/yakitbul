@@ -6,7 +6,8 @@ yakındaki istasyonları haritada gösteren ve araç bilgilerini kaydeden mobil 
 > Durum: **Çalışan MVP**. 4 marka, 82 bölge, 973 ilçe ve 2.000'den fazla gerçek
 > fiyat kaydı ile geliyor. Shell ilçe bazlı, diğer markalar il bazlı fiyat yayınlıyor.
 >
-> GitHub: <https://github.com/demirkan-lab/yakitbul>
+> GitHub: <https://github.com/demirkan-lab/yakitbul>  
+> Test APK: <https://github.com/demirkan-lab/yakitbul/releases/tag/test-1.0.4>
 
 > **Önemli:** Android/Gradle, proje yolunda Türkçe karakter kabul etmez.
 > Bu yüzden proje `yakitbul` (ASCII) klasöründe tutulmalıdır. Eski `yakıtbul`

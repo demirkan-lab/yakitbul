@@ -61,7 +61,8 @@ kontrol edin.
 - [ ] `POST_NOTIFICATIONS` izni ve bildirim izni akışı test edildi
 - [ ] Muayene/sigorta hatırlatıcıları 30/7/0 gün için planlanıyor
 - [ ] Fiyat değişim bildirimleri seçili il/ilçe için çalışıyor
-- [ ] `PRICES_URL` public ve HTTPS; APK bu adresle derlendi
+- [x] `PRICES_URL` public ve HTTPS; APK bu adresle derlendi
+- [x] GitHub Actions Android SDK 37.0 ile APK üretimi doğrulandı
 - [ ] WorkManager görevi uygulama kapalıyken test edildi
 - [ ] Bildirim izni verilmezse uygulama çökmeden çalışıyor
 - [ ] Reklam beyanı: **Reklam yok** (AdMob eklenirse güncellenmeli)
