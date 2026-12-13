@@ -15,9 +15,9 @@ formlarında kullanılacak hazır metinleri içerir.
 - **Reklam içeriyor mu?:** Hayır
 - **Uygulama içi satın alma:** Yok
 - **Hesap gerekiyor mu?:** Hayır
-- **Web sitesi:** https://demirkan-lab.github.io/yakitbul/
+- **Web sitesi:** https://demirkan-lab.github.io/yakitbul-privacy/
 - **Destek:** https://github.com/demirkan-lab/yakitbul/issues
-- **Gizlilik politikası:** https://demirkan-lab.github.io/yakitbul/privacy-policy.html
+- **Gizlilik politikası:** https://demirkan-lab.github.io/yakitbul-privacy/privacy-policy.html
 - **İletişim e-postası:** `demirkan-lab@users.noreply.github.com`
 
 > Not: Play Console iletişim e-postası, mağaza kaydında herkese açık görünür.

@@ -4,7 +4,7 @@
 **Uygulama:** YakıtBul – Güncel Akaryakıt Fiyatları  
 **Geliştirici:** demirkan-lab  
 **Destek:** [GitHub Issues](https://github.com/demirkan-lab/yakitbul/issues)  
-**Web sürümü:** <https://demirkan-lab.github.io/yakitbul/privacy-policy.html>
+**Web sürümü:** <https://demirkan-lab.github.io/yakitbul-privacy/privacy-policy.html>
 
 Bu gizlilik politikası, YakıtBul mobil uygulamasının hangi verileri işlediğini
 açıklar.

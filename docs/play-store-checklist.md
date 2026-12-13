@@ -40,16 +40,17 @@ kontrol edin.
 - [ ] Tam açıklama (aşağıdaki taslak)
 - [x] Uygulama ikonu: `assets/icon-512.png` (512 × 512 PNG)
 - [x] Öne çıkan grafik: `assets/feature-graphic-1024x500.png`
-- [ ] Telefon ekran görüntüleri: en az 2 adet (16:9 veya 9:16)
-- [ ] Mağaza görselleri cihazda son kontrol edildi
-- [ ] Kategori: **Araçlar** (alternatif: Haritalar ve Navigasyon)
+- [x] Telefon ekran görüntüleri: 4 adet, 1080 × 2160 (en fazla 2:1)
+- [x] Mağaza görselleri web önizlemede kontrol edildi
+- [x] Kategori: **Araçlar** (alternatif: Haritalar ve Navigasyon)
 - [ ] Etiketler: yakıt, benzin, motorin, LPG, akaryakıt, fiyat
 - [ ] İletişim e-postası
-- [ ] Gizlilik politikası URL'si (GitHub Pages'te yayımlanabilir)
+- [x] Gizlilik politikası URL'si:
+  <https://demirkan-lab.github.io/yakitbul-privacy/privacy-policy.html>
 
 ## 4. Uygulama içeriği beyanları
 
-- [ ] Gizlilik politikası: `docs/privacy-policy.md` güncel ve yayımlandı
+- [x] Gizlilik politikası: `docs/privacy-policy.md` güncel ve yayımlandı
 - [ ] Veri güvenliği formu:
   - [ ] **Konum (yaklaşık/kesin):** isteğe bağlı, yalnızca cihazda kullanılıyor;
     toplanmıyor, paylaşılmıyor
@@ -83,7 +84,7 @@ kontrol edin.
 - [ ] Her ekranda "tavsiye fiyatı, pompa fiyatı farklı olabilir" uyarısı var
 - [ ] Kaynak sitelerin kullanım koşulları ve robots.txt kontrol edildi
 - [ ] Fiyat verisi sağlayıcısıyla ticari kullanım/lisans şartları netleştirildi
-- [ ] KVKK aydınlatma metni ve gizlilik politikası yayımlandı
+- [x] KVKK aydınlatma metni ve gizlilik politikası yayımlandı
 - [ ] Gerekirse hukuk danışmanından görüş alındı
 
 ## 6. Test

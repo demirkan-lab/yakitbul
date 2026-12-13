@@ -7,7 +7,9 @@ yakındaki istasyonları haritada gösteren ve araç bilgilerini kaydeden mobil 
 > fiyat kaydı ile geliyor. Shell ilçe bazlı, diğer markalar il bazlı fiyat yayınlıyor.
 >
 > GitHub: <https://github.com/demirkan-lab/yakitbul>  
-> Test APK: <https://github.com/demirkan-lab/yakitbul/releases/tag/test-1.0.4>
+> Test APK: <https://github.com/demirkan-lab/yakitbul/releases/tag/test-1.0.4>  
+> Web: <https://demirkan-lab.github.io/yakitbul-privacy/>  
+> Gizlilik: <https://demirkan-lab.github.io/yakitbul-privacy/privacy-policy.html>
 
 > **Önemli:** Android/Gradle, proje yolunda Türkçe karakter kabul etmez.
 > Bu yüzden proje `yakitbul` (ASCII) klasöründe tutulmalıdır. Eski `yakıtbul`
