@@ -395,7 +395,7 @@ class SettingsScreen extends StatelessWidget {
                 onTap: () => showAboutDialog(
                   context: context,
                   applicationName: 'YakıtBul',
-                  applicationVersion: '1.0.4',
+                  applicationVersion: '1.0.5',
                   applicationLegalese:
                       'Fiyatlar bilgilendirme amaçlıdır. Harita ve istasyon '
                       'verisi © OpenStreetMap contributors.',

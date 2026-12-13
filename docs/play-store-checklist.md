@@ -18,7 +18,7 @@ kontrol edin.
 
 - [ ] Uygulama adı: **YakıtBul** (Play'de ve TürkPatent'te çakışma kontrolü)
 - [ ] Paket adı: `com.yakitbul.yakitbul`
-- [ ] Sürüm: `1.0.4+5`
+- [ ] Sürüm: `1.0.5+6`
 - [x] `flutter build appbundle --release` ile AAB üretildi
 - [x] İmzalama anahtarı (keystore) oluşturuldu; yerel yedek hazır
 - [ ] Keystore ve şifreler off-site / şifreli yedeğe taşındı

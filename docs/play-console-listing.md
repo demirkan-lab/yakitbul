@@ -116,7 +116,7 @@ Ayrıca:
 ## 7. Play App Signing
 
 - Upload anahtarı: `upload` alias, `android/app/upload-keystore.jks`
-- AAB: `YakitBul-1.0.4.aab`
+- AAB: `YakitBul-1.0.5.aab`
 - Play Console’da **Play App Signing** etkinleştirilmeli.
 - Gelecekteki sürümler aynı upload anahtarıyla imzalanmalı.
 - Keystore ve şifreler `Desktop/YakitBul-Play-Yedek` klasöründe; off-site
@@ -159,5 +159,5 @@ bildirebilirsiniz.
 4. Veri güvenliği ve içerik derecelendirmesi formlarını doldur.
 5. Gizlilik politikası URL’sini ekle.
 6. **Test ve yayınlama → Kapalı test → Yeni sürüm** ile
-   `YakitBul-1.0.4.aab` dosyasını yükle.
+   `YakitBul-1.0.5.aab` dosyasını yükle.
 7. Kapalı testi başlat ve test kullanıcılarını ekle.

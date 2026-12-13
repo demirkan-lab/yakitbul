@@ -135,7 +135,7 @@ class PriceAlertService {
             uri,
             headers: const {
               'accept': 'application/json',
-              'user-agent': 'YakitBul/1.0.4',
+              'user-agent': 'YakitBul/1.0.5',
             },
           )
           .timeout(const Duration(seconds: 20));
