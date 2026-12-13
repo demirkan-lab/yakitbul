@@ -176,7 +176,7 @@ Uygulama, derleme sırasında verilen `PRICES_URL` adresinden güncel JSON'u çe
 
 ```bash
 flutter build apk --release \
-  --dart-define=PRICES_URL=https://raw.githubusercontent.com/KULLANICI/yakitbul/main/data/prices.json
+  --dart-define=PRICES_URL=https://raw.githubusercontent.com/demirkan-lab/yakitbul/main/data/prices.json
 ```
 
 - Uzak istek 5 saniye içinde yanıt vermezse cihazdaki son önbellek kullanılır.

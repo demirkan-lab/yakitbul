@@ -5,6 +5,8 @@ yakındaki istasyonları haritada gösteren ve araç bilgilerini kaydeden mobil 
 
 > Durum: **Çalışan MVP**. 4 marka, 82 bölge, 973 ilçe ve 2.000'den fazla gerçek
 > fiyat kaydı ile geliyor. Shell ilçe bazlı, diğer markalar il bazlı fiyat yayınlıyor.
+>
+> GitHub: <https://github.com/demirkan-lab/yakitbul>
 
 > **Önemli:** Android/Gradle, proje yolunda Türkçe karakter kabul etmez.
 > Bu yüzden proje `yakitbul` (ASCII) klasöründe tutulmalıdır. Eski `yakıtbul`
@@ -111,7 +113,7 @@ Yerel çalıştırmada uzak veriyi test etmek için:
 
 ```bash
 flutter run -d chrome \
-  --dart-define=PRICES_URL=https://raw.githubusercontent.com/KULLANICI/yakitbul/main/data/prices.json
+  --dart-define=PRICES_URL=https://raw.githubusercontent.com/demirkan-lab/yakitbul/main/data/prices.json
 ```
 
 GitHub Actions APK iş akışı bu adresi otomatik olarak repo bilgisinden üretir.
@@ -210,7 +212,7 @@ GitHub'a gönderebilirsin:
 git config user.name "Adın Soyadın"
 git config user.email "github-epostan@example.com"
 git commit -m "YakıtBul 1.0.4"
-git remote add origin https://github.com/KULLANICI/yakitbul.git
+git remote add origin https://github.com/demirkan-lab/yakitbul.git
 git push -u origin main
 ```
 
