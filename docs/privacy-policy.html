@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>YakıtBul Gizlilik Politikası</title>
+<meta name="description" content="YakıtBul uygulamasının gizlilik politikası ve veri işleme esasları.">
+<style>
+  :root {
+    color-scheme: light;
+    --ink: #102a3a;
+    --muted: #5b7484;
+    --teal: #12758a;
+    --line: #dce8ee;
+    --paper: #f4f8fa;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+    color: var(--ink);
+    background: var(--paper);
+    line-height: 1.72;
+  }
+  header {
+    background: linear-gradient(135deg, #0a2230, #0d3444 58%, #0b2838);
+    color: #fff;
+    padding: 40px 20px;
+  }
+  .wrap { max-width: 820px; margin: 0 auto; }
+  header h1 { margin: 0 0 8px; font-size: clamp(1.7rem, 4vw, 2.4rem); letter-spacing: -.02em; }
+  header p { margin: 0; color: #c7e3ec; }
+  main { padding: 36px 20px 60px; }
+  article {
+    background: #fff; border: 1px solid var(--line); border-radius: 18px;
+    padding: clamp(22px, 4vw, 42px); box-shadow: 0 8px 30px rgba(13,45,61,.05);
+  }
+  h2 { font-size: 1.22rem; margin: 30px 0 8px; color: var(--teal); }
+  h2:first-of-type { margin-top: 0; }
+  h3 { font-size: 1.02rem; margin: 20px 0 4px; }
+  p, li { color: #2c4654; }
+  ul { padding-left: 22px; }
+  li { margin: 4px 0; }
+  .meta {
+    display: grid; gap: 4px; padding: 14px 16px; margin: 0 0 24px;
+    background: #f1f7f9; border: 1px solid var(--line); border-radius: 12px;
+    font-size: .93rem;
+  }
+  .meta strong { color: var(--main); }
+  a { color: var(--teal); font-weight: 600; }
+  .notice {
+    margin-top: 28px; padding: 14px 16px; border-radius: 12px;
+    background: #fff8e8; border: 1px solid #f1dfb4; color: #6d5420; font-size: .9rem;
+  }
+  footer { max-width: 820px; margin: 0 auto; padding: 0 20px 40px; color: var(--muted); font-size: .86rem; }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <h1>YakıtBul Gizlilik Politikası</h1>
+    <p>Hesap açmadan, reklamsız kullanım için tasarlandı.</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <article>
+    <div class="meta">
+      <div><strong>Yürürlük tarihi:</strong> 13 Aralık 2026</div>
+      <div><strong>Uygulama:</strong> YakıtBul – Güncel Akaryakıt Fiyatları</div>
+      <div><strong>Geliştirici:</strong> demirkan-lab</div>
+      <div><strong>Destek:</strong> <a href="https://github.com/demirkan-lab/yakitbul/issues">GitHub Issues</a></div>
+    </div>
+
+    <p>Bu gizlilik politikası, YakıtBul mobil uygulamasının hangi verileri işlediğini ve verilerinizi nasıl koruduğunu açıklar.</p>
+
+    <h2>Özet</h2>
+    <p>YakıtBul hesap açmanızı istemez. Favoriler, araç bilgileri ve son seçtiğiniz il/ilçe/yakıt bilgisi cihazınızda saklanır. Konum izni isteğe bağlıdır; yalnızca “Konumumu kullan” dediğinizde yakındaki istasyonları bulmak için kullanılır. Konum koordinatlarınız bir sunucuya gönderilmez.</p>
+
+    <h2>Cihazda saklanan veriler</h2>
+    <ul>
+      <li>Favori markalar ve favori istasyonlar</li>
+      <li>Son seçilen il, ilçe ve yakıt türü</li>
+      <li>Araç bilgileri: plaka, marka, model, muayene ve sigorta tarihleri</li>
+      <li>Muayene/sigorta hatırlatıcı bildirimleri ve zamanlamaları</li>
+      <li>Yakıt fişi fotoğrafları ve fiş notları</li>
+      <li>Kaza tutanağı kayıtları (kaza yeri, açıklama, karşı taraf bilgileri)</li>
+      <li>Tema ve renk tercihleri</li>
+      <li>Son başarılı fiyat verisinin önbelleği</li>
+      <li>Uygulama tercihleri ve bildirim ayarları</li>
+    </ul>
+    <p>Bu bilgiler <code>SharedPreferences</code>, uygulamanın özel dosya alanı ve işletim sisteminin bildirim altyapısı aracılığıyla yalnızca cihazda tutulur. Uygulamayı kaldırdığınızda bu veriler de silinir. Araç bilgileri, fiş fotoğrafları ve kaza tutanakları geliştiriciye veya bir sunucuya gönderilmez.</p>
+
+    <h2>Bildirimler</h2>
+    <ul>
+      <li>Muayene ve sigorta hatırlatıcıları cihazda planlanır.</li>
+      <li>Fiyat değişim bildirimleri açıksa uygulama, kamuya açık fiyat verisi adresini yaklaşık 3 saatte bir arka planda denetler. Hangi il/ilçenin seçili olduğu sunucuya gönderilmez; filtreleme cihazda yapılır.</li>
+      <li>Bildirim izni isteğe bağlıdır; verilmezse uygulama çalışmaya devam eder.</li>
+      <li>Bildirimler için sunucuya kişisel veri gönderilmez. Fiyat verisi isteği, barındırma sağlayıcısının standart teknik günlüklerinde IP adresi içerebilir.</li>
+    </ul>
+
+    <h2>Kamera ve fotoğraflar</h2>
+    <ul>
+      <li>Kamera/galeri yalnızca “Yakıt Fişlerim” bölümünde fiş fotoğrafı eklerken açılır.</li>
+      <li>Fiş fotoğrafları uygulamanın cihazdaki özel klasöründe saklanır.</li>
+      <li>Fotoğraflar sunucuya yüklenmez, üçüncü taraflarla paylaşılmaz.</li>
+      <li>Paylaş dediğinizde fotoğraf yalnızca seçtiğiniz uygulamaya gönderilir.</li>
+    </ul>
+
+    <h2>Konum</h2>
+    <ul>
+      <li>Konum izni vermek zorunlu değildir.</li>
+      <li>“Konumumu kullan” seçildiğinde cihazın enlem/boylam bilgisi yalnızca cihazda, seçili bölgedeki istasyonları mesafeye göre sıralamak için kullanılır.</li>
+      <li>Koordinatlar geliştiriciye veya bir istasyon API’sine gönderilmez.</li>
+      <li>Bu koordinatlar geliştirici tarafından saklanmaz, profilleme veya reklam için kullanılmaz.</li>
+      <li>İzin vermezseniz seçtiğiniz ilçenin merkezi kullanılır.</li>
+    </ul>
+
+    <h2>Toplanmayan veriler</h2>
+    <ul>
+      <li>Ad, e-posta, telefon veya hesap bilgisi</li>
+      <li>Kişi listesi, mikrofon veya genel dosya erişimi</li>
+      <li>Reklam kimliği</li>
+      <li>Kullanım analitiği veya çökme raporları</li>
+    </ul>
+    <p>Uygulama reklam göstermez ve üçüncü taraf analitik SDK’sı içermez.</p>
+
+    <h2>Fiyat ve harita verileri</h2>
+    <p>Uygulama, akaryakıt fiyatlarını markaların kamuya açık fiyat sayfalarından derlenmiş bir veri dosyasından okur. Fiyat güncellemesi ve harita karoları için yapılan HTTP isteklerinde barındırma sağlayıcıları standart teknik günlükler (IP adresi gibi) tutabilir; bu veriler geliştirici tarafından saklanmaz.</p>
+    <p>Harita ve istasyon verileri OpenStreetMap contributors’a aittir (ODbL). Fiyatlar bilgilendirme amaçlıdır; istasyon pompa fiyatı farklı olabilir.</p>
+
+    <h2>Veri paylaşımı</h2>
+    <ul>
+      <li>Konum koordinatları istasyon sorgusu için bir sunucuya gönderilmez; eşleştirme cihazdaki yerel istasyon verisiyle yapılır.</li>
+      <li>Harita görüntülenirken yalnızca görünen bölgeye ait harita karoları OpenStreetMap sunucularından istenir.</li>
+      <li>Kişisel veriler satılmaz veya reklam amacıyla paylaşılmaz.</li>
+      <li>Araç bilgileri, fiş fotoğrafları ve kaza tutanakları hiçbir üçüncü tarafla paylaşılmaz.</li>
+    </ul>
+
+    <h2>Çocukların gizliliği</h2>
+    <p>Uygulama 13 yaş altı çocuklara yönelik değildir ve bilerek çocuklardan kişisel veri toplamaz.</p>
+
+    <h2>KVKK kapsamındaki haklarınız</h2>
+    <p>6698 sayılı Kişisel Verilerin Korunması Kanunu kapsamında veri sorumlusuna başvurarak kişisel verilerinizin işlenip işlenmediğini öğrenme, düzeltme veya silme talep etme haklarına sahipsiniz. Konum izni verdiyseniz koordinatlar yalnızca istasyon sorgusu için işlenir; araç bilgileri ve favoriler cihazda kaldığı için silme işlemi uygulama verilerinin temizlenmesiyle yapılır.</p>
+
+    <h2>Değişiklikler</h2>
+    <p>Bu politika güncellenirse yürürlük tarihi ve uygulama sürümü ile birlikte yayımlanır.</p>
+
+    <h2>İletişim</h2>
+    <p>Sorularınız ve destek talepleriniz için <a href="https://github.com/demirkan-lab/yakitbul/issues">GitHub Issues</a> sayfasını kullanabilirsiniz.</p>
+
+    <div class="notice">YakıtBul resmî bir kurum veya marka uygulaması değildir. Marka adları yalnızca fiyat karşılaştırması amacıyla kullanılmaktadır.</div>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a href="index.html">YakıtBul ana sayfa</a> · <a href="https://github.com/demirkan-lab/yakitbul">GitHub</a>
+  </div>
+</footer>
+</body>
+</html>

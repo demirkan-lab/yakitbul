@@ -2,8 +2,9 @@
 
 **Yürürlük tarihi:** 13 Aralık 2026  
 **Uygulama:** YakıtBul – Güncel Akaryakıt Fiyatları  
-**Geliştirici:** [Ad Soyad / şirket unvanı]  
-**İletişim:** [e-posta adresi]
+**Geliştirici:** demirkan-lab  
+**Destek:** [GitHub Issues](https://github.com/demirkan-lab/yakitbul/issues)  
+**Web sürümü:** <https://demirkan-lab.github.io/yakitbul/privacy-policy.html>
 
 Bu gizlilik politikası, YakıtBul mobil uygulamasının hangi verileri işlediğini
 açıklar.
@@ -108,7 +109,9 @@ yayımlanır.
 
 ## İletişim
 
-Sorularınız için: [e-posta adresi]
+Sorularınız ve destek talepleriniz için
+[GitHub Issues](https://github.com/demirkan-lab/yakitbul/issues) sayfasını
+kullanabilirsiniz.
 
-> Not: Bu taslaktır; yayından önce geliştirici adı, iletişim adresi ve varsa
-> şirket bilgileriyle doldurulmalı, hukuki danışmanlık alınmalıdır.
+> Bu metin bilgilendirme amaçlıdır; yayın öncesi hukuki danışmanlık alınması
+> önerilir.

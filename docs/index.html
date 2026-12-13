@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>YakıtBul - Akaryakıt Fiyatları</title>
+<meta name="description" content="81 il ve 973 ilçede benzin, motorin ve LPG fiyatlarını karşılaştırın; yakındaki istasyonları bulun.">
+<style>
+  :root {
+    color-scheme: light;
+    --navy: #0d2d3d;
+    --navy-2: #174a61;
+    --teal: #12758a;
+    --mint: #4ade80;
+    --paper: #f4f8fa;
+    --card: #ffffff;
+    --ink: #102a3a;
+    --muted: #5b7484;
+    --line: #dce8ee;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+    color: var(--ink);
+    background: var(--paper);
+    line-height: 1.65;
+  }
+  .hero {
+    background:
+      radial-gradient(circle at 85% 15%, rgba(74, 222, 128, .18), transparent 28rem),
+      radial-gradient(circle at 8% 100%, rgba(18, 117, 138, .55), transparent 30rem),
+      linear-gradient(135deg, #0a2230, #0d3444 58%, #0b2838);
+    color: #fff;
+    padding: 56px 20px 48px;
+  }
+  .wrap { max-width: 980px; margin: 0 auto; }
+  .brand { display: flex; align-items: center; gap: 18px; }
+  .brand img { width: 84px; height: 84px; border-radius: 20px; box-shadow: 0 12px 34px rgba(0,0,0,.28); }
+  h1 { font-size: clamp(2rem, 5vw, 3.1rem); letter-spacing: -.03em; margin: 0; }
+  .tagline { margin: 6px 0 0; color: #c7e3ec; font-size: 1.05rem; }
+  .hero p.lead { max-width: 700px; margin: 26px 0 0; color: #d7e9f0; font-size: 1.05rem; }
+  .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center;
+    min-height: 44px; padding: 0 20px; border-radius: 12px;
+    font-weight: 700; text-decoration: none; border: 1px solid transparent;
+  }
+  .btn.primary { background: #fff; color: #0b3444; }
+  .btn.secondary { border-color: rgba(255,255,255,.35); color: #fff; }
+  .note { margin-top: 12px; font-size: .82rem; color: #9fc0cd; }
+  main { padding: 42px 20px 60px; }
+  .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+  .card {
+    background: var(--card); border: 1px solid var(--line); border-radius: 18px;
+    padding: 24px; box-shadow: 0 8px 30px rgba(13, 45, 61, .05);
+  }
+  .card h2 { margin: 0 0 10px; font-size: 1.15rem; }
+  .card ul { margin: 0; padding-left: 20px; color: var(--muted); }
+  .card li { margin: 5px 0; }
+  .shots { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; margin-top: 28px; }
+  .shots img { width: 100%; border-radius: 16px; border: 1px solid var(--line); box-shadow: 0 10px 26px rgba(13,45,61,.10); }
+  .links { margin-top: 28px; display: flex; flex-wrap: wrap; gap: 14px; }
+  .links a { color: var(--teal); font-weight: 700; text-decoration: none; }
+  footer { border-top: 1px solid var(--line); padding: 24px 20px; color: var(--muted); font-size: .875rem; }
+  @media (max-width: 760px) {
+    .grid { grid-template-columns: 1fr; }
+    .shots { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .brand img { width: 64px; height: 64px; }
+  }
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <div class="brand">
+      <img src="icon-512.png" alt="YakıtBul uygulama ikonu">
+      <div>
+        <h1>YakıtBul</h1>
+        <p class="tagline">Türkiye Güncel Akaryakıt Fiyatları</p>
+      </div>
+    </div>
+    <p class="lead">81 il ve 973 ilçede benzin, motorin ve LPG fiyatlarını marka marka karşılaştır; yakındaki istasyonları haritada gör, yol tarifi al ve araç masraflarını hesapla.</p>
+    <div class="actions">
+      <a class="btn primary" href="https://github.com/demirkan-lab/yakitbul/releases/tag/test-1.0.4">Test APK'sını indir</a>
+      <a class="btn secondary" href="privacy-policy.html">Gizlilik Politikası</a>
+    </div>
+    <p class="note">Test APK’sı debug anahtarıyla imzalanmıştır. Play Store sürümü ayrıca yayınlanacaktır.</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="grid">
+    <section class="card">
+      <h2>Fiyat karşılaştırma</h2>
+      <ul>
+        <li>Opet, Petrol Ofisi, Aytemiz ve Shell</li>
+        <li>Benzin, motorin ve LPG</li>
+        <li>İl ve ilçe bazlı fiyatlar</li>
+        <li>En düşük fiyat ve ortalama</li>
+      </ul>
+    </section>
+    <section class="card">
+      <h2>İstasyonlar ve harita</h2>
+      <ul>
+        <li>Seçili ilçedeki tüm kayıtlı istasyonlar</li>
+        <li>KM mesafesi ve Google Maps yol tarifi</li>
+        <li>Favori istasyonlar</li>
+        <li>OpenStreetMap verisi</li>
+      </ul>
+    </section>
+    <section class="card">
+      <h2>Araç ve bütçe</h2>
+      <ul>
+        <li>Depo dolum ve gidiş-dönüş hesabı</li>
+        <li>Muayene ve sigorta hatırlatıcıları</li>
+        <li>Yakıt fişi fotoğrafları</li>
+        <li>Kaza tutanağı kaydı</li>
+      </ul>
+    </section>
+    <section class="card">
+      <h2>Gizlilik odaklı</h2>
+      <ul>
+        <li>Hesap açmadan kullanım</li>
+        <li>Reklam ve analitik SDK yok</li>
+        <li>Araç ve fiş verileri cihazda</li>
+        <li>Konum isteğe bağlı</li>
+      </ul>
+    </section>
+  </div>
+
+  <div class="shots">
+    <img src="screenshots/01-fiyatlar.png" alt="Fiyatlar ekranı">
+    <img src="screenshots/02-harita.png" alt="Harita ekranı">
+    <img src="screenshots/03-hesapla.png" alt="Yakıt hesaplama ekranı">
+    <img src="screenshots/04-profil.png" alt="Profil ekranı">
+  </div>
+
+  <div class="links">
+    <a href="https://github.com/demirkan-lab/yakitbul">GitHub deposu</a>
+    <a href="https://github.com/demirkan-lab/yakitbul/issues">Destek</a>
+    <a href="privacy-policy.html">Gizlilik</a>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    YakıtBul resmî bir kurum veya marka uygulaması değildir. Fiyatlar bilgilendirme amaçlıdır; istasyon pompa fiyatı farklı olabilir. Harita ve istasyon verisi © OpenStreetMap contributors (ODbL).
+  </div>
+</footer>
+</body>
+</html>
