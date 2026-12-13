@@ -1,0 +1,22 @@
+{
+  "name": "yakitbul-data",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "YakıtBul veri toplama ve normalizasyon betikleri",
+  "scripts": {
+    "districts:build": "node scripts/build-districts.mjs",
+    "stations:build": "node scripts/build-stations.mjs",
+    "fetch:prices": "node scripts/fetch-prices.mjs",
+    "preview:web": "node scripts/serve-web.mjs",
+    "icon:make": "node scripts/make-icon.mjs",
+    "store:assets": "node scripts/make-store-assets.mjs"
+  },
+  "dependencies": {
+    "cheerio": "^1.0.0"
+  },
+  "devDependencies": {
+    "osm-pbf-parser": "^2.3.0",
+    "sharp": "^0.35.6"
+  }
+}

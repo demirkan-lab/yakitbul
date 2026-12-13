@@ -1,0 +1,41 @@
+name: Fiyatları Güncelle
+
+on:
+  schedule:
+    # UTC: Türkiye saatiyle 07:15, 13:15, 19:15
+    - cron: '15 4,10,16 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Repoyu al
+        uses: actions/checkout@v4
+
+      - name: Node.js kur
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Bağımlılıkları kur
+        run: npm ci --omit=dev
+
+      - name: Fiyatları çek
+        run: npm run fetch:prices
+
+      - name: Değişiklik varsa commit et
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git diff --quiet -- data/prices.json; then
+            echo "Fiyat değişikliği yok."
+          else
+            git add data/prices.json
+            git commit -m "chore: fiyat verisini güncelle"
+            git push
+          fi

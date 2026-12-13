@@ -1,0 +1,50 @@
+name: Android APK
+
+on:
+  workflow_dispatch:
+  push:
+    tags:
+      - 'v*'
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Repoyu al
+        uses: actions/checkout@v4
+
+      - name: Java 17 kur
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Flutter kur
+        uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          cache: true
+
+      - name: Bağımlılıkları kur
+        run: flutter pub get
+
+      - name: Android SDK 37
+        run: |
+          SDKMANAGER="$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager"
+          if [ ! -x "$SDKMANAGER" ]; then SDKMANAGER="$(command -v sdkmanager)"; fi
+          yes | "$SDKMANAGER" "platforms;android-37" "build-tools;36.0.0" > /dev/null
+
+      - name: APK derle
+        run: >-
+          flutter build apk --release
+          --dart-define=PRICES_URL=https://raw.githubusercontent.com/${{ github.repository }}/${{ github.event.repository.default_branch }}/data/prices.json
+
+      - name: APK'yı yükle
+        uses: actions/upload-artifact@v4
+        with:
+          name: yakitbul-apk
+          path: build/app/outputs/flutter-apk/app-release.apk
+          retention-days: 30
