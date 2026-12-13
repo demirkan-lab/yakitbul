@@ -19,16 +19,18 @@ kontrol edin.
 - [ ] Uygulama adı: **YakıtBul** (Play'de ve TürkPatent'te çakışma kontrolü)
 - [ ] Paket adı: `com.yakitbul.yakitbul`
 - [ ] Sürüm: `1.0.4+5`
-- [ ] `flutter build appbundle --release` ile AAB üretildi
-- [ ] İmzalama anahtarı (keystore) oluşturuldu ve güvenli yedeklendi
-- [ ] `key.properties` repoya eklenmedi
+- [x] `flutter build appbundle --release` ile AAB üretildi
+- [x] İmzalama anahtarı (keystore) oluşturuldu; yerel yedek hazır
+- [ ] Keystore ve şifreler off-site / şifreli yedeğe taşındı
+- [x] `key.properties` repoya eklenmedi
 - [x] Target SDK 36 (Play Console uyarısına göre kontrol edilmeli)
 - [x] Compile SDK 37 (`flutter_local_notifications` gereksinimi)
 - [x] Min SDK 24 (Android 7.0+)
 - [x] 64-bit desteği var (Flutter varsayılan)
 - [x] Yerel test APK'sı üretildi: `build/app/outputs/flutter-apk/app-release.apk`
-- [ ] Release keystore oluşturuldu (`docs/release-signing.md`)
-- [ ] AAB üretildi ve imzası doğrulandı
+- [x] Release keystore oluşturuldu (`docs/release-signing.md`)
+- [x] AAB üretildi ve imzası doğrulandı
+- [x] Release APK upload anahtarıyla imzalandı ve doğrulandı
 
 ## 3. Mağaza kaydı
 

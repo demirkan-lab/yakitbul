@@ -63,3 +63,6 @@ android/key.properties
 
 # APK çıktıları (GitHub Releases kullanın)
 *.apk
+
+# Android App Bundle çıktıları
+*.aab
