@@ -3,6 +3,7 @@
 **Yürürlük tarihi:** 13 Aralık 2026  
 **Uygulama:** YakıtBul – Güncel Akaryakıt Fiyatları  
 **Geliştirici:** demirkan-lab  
+**E-posta:** <dmkndemirkan@gmail.com>  
 **Destek:** [GitHub Issues](https://github.com/demirkan-lab/yakitbul/issues)  
 **Web sürümü:** <https://demirkan-lab.github.io/yakitbul-privacy/privacy-policy.html>
 
@@ -110,6 +111,7 @@ yayımlanır.
 ## İletişim
 
 Sorularınız ve destek talepleriniz için
+<dmkndemirkan@gmail.com> adresine e-posta gönderebilir veya
 [GitHub Issues](https://github.com/demirkan-lab/yakitbul/issues) sayfasını
 kullanabilirsiniz.
 
