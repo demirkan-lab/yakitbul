@@ -52,6 +52,7 @@ kontrol edin.
 ## 4. Uygulama içeriği beyanları
 
 - [x] Gizlilik politikası: `docs/privacy-policy.md` güncel ve yayımlandı
+- [x] Gizlilik politikası uygulama içinden erişilebilir (Ayarlar)
 - [ ] Veri güvenliği formu:
   - [ ] **Konum (yaklaşık/kesin):** isteğe bağlı, yalnızca cihazda kullanılıyor;
     toplanmıyor, paylaşılmıyor

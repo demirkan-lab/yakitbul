@@ -18,6 +18,7 @@ formlarında kullanılacak hazır metinleri içerir.
 - **Web sitesi:** https://demirkan-lab.github.io/yakitbul-privacy/
 - **Destek:** https://github.com/demirkan-lab/yakitbul/issues
 - **Gizlilik politikası:** https://demirkan-lab.github.io/yakitbul-privacy/privacy-policy.html
+- **Uygulama içi gizlilik bağlantısı:** Ayarlar → Gizlilik Politikası
 - **İletişim e-postası:** `dmkndemirkan@gmail.com`
 
 > Play Console iletişim e-postası mağaza kaydında herkese açık görünür.

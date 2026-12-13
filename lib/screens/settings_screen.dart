@@ -14,6 +14,8 @@ class SettingsScreen extends StatelessWidget {
 
   static const _storeUrl =
       'https://play.google.com/store/apps/details?id=com.yakitbul.yakitbul';
+  static const _privacyUrl =
+      'https://demirkan-lab.github.io/yakitbul-privacy/privacy-policy.html';
 
   Future<void> _shareApp(BuildContext context) async {
     final isim = 'YakıtBul';
@@ -44,6 +46,29 @@ class SettingsScreen extends StatelessWidget {
       ScaffoldMessenger.of(context).showSnackBar(
         const SnackBar(
           content: Text('Play Store açılamadı.'),
+          behavior: SnackBarBehavior.floating,
+        ),
+      );
+    }
+  }
+
+  Future<void> _openPrivacy(BuildContext context) async {
+    final uri = Uri.parse(_privacyUrl);
+    try {
+      final opened = await launchUrl(uri, mode: LaunchMode.externalApplication);
+      if (!opened && context.mounted) {
+        ScaffoldMessenger.of(context).showSnackBar(
+          const SnackBar(
+            content: Text('Gizlilik politikası açılamadı.'),
+            behavior: SnackBarBehavior.floating,
+          ),
+        );
+      }
+    } catch (_) {
+      if (!context.mounted) return;
+      ScaffoldMessenger.of(context).showSnackBar(
+        const SnackBar(
+          content: Text('Gizlilik politikası açılamadı.'),
           behavior: SnackBarBehavior.floating,
         ),
       );
@@ -350,6 +375,15 @@ class SettingsScreen extends StatelessWidget {
                 ink: ink,
                 muted: muted,
                 onTap: () => _rateApp(context),
+              ),
+              Divider(height: 20, color: border),
+              _ActionTile(
+                icon: Icons.privacy_tip_outlined,
+                title: 'Gizlilik Politikası',
+                subtitle: 'Verilerin nasıl işlendiğini oku',
+                ink: ink,
+                muted: muted,
+                onTap: () => _openPrivacy(context),
               ),
               Divider(height: 20, color: border),
               _ActionTile(
