@@ -30,6 +30,7 @@ kontrol edin.
 - [x] Yerel test APK'sı üretildi: `build/app/outputs/flutter-apk/app-release.apk`
 - [x] Release keystore oluşturuldu (`docs/release-signing.md`)
 - [x] AAB üretildi ve imzası doğrulandı
+- [x] AAB `bundletool validate` ile doğrulandı
 - [x] Release APK upload anahtarıyla imzalandı ve doğrulandı
 
 ## 3. Mağaza kaydı
