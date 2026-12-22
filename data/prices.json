@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-21T16:53:33.039Z",
+  "generatedAt": "2026-12-22T04:55:58.363Z",
   "currency": "TRY",
   "unit": "TL/L",
   "brands": [
@@ -9559,7 +9559,7 @@
       "regionId": "tr-01",
       "districtId": null,
       "price": 76.76,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -9606,8 +9606,8 @@
       "fuelId": "motorin",
       "regionId": "tr-01",
       "districtId": null,
-      "price": 87.83,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "price": 91.02,
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -9871,7 +9871,7 @@
       "regionId": "tr-02",
       "districtId": null,
       "price": 77.1,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -9918,8 +9918,8 @@
       "fuelId": "motorin",
       "regionId": "tr-02",
       "districtId": null,
-      "price": 88.2,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "price": 91.42,
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -10023,7 +10023,7 @@
       "regionId": "tr-03",
       "districtId": null,
       "price": 77.03,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -10070,8 +10070,8 @@
       "fuelId": "motorin",
       "regionId": "tr-03",
       "districtId": null,
-      "price": 88.25,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "price": 91.42,
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -10295,7 +10295,7 @@
       "regionId": "tr-04",
       "districtId": null,
       "price": 77.47,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -10342,8 +10342,8 @@
       "fuelId": "motorin",
       "regionId": "tr-04",
       "districtId": null,
-      "price": 88.57,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "price": 91.82,
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -10399,7 +10399,7 @@
       "regionId": "tr-05",
       "districtId": null,
       "price": 76.52,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -10446,8 +10446,8 @@
       "fuelId": "motorin",
       "regionId": "tr-05",
       "districtId": null,
-      "price": 87.58,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "price": 90.82,
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -10599,7 +10599,7 @@
       "regionId": "tr-06",
       "districtId": null,
       "price": 75.92,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -10646,8 +10646,8 @@
       "fuelId": "motorin",
       "regionId": "tr-06",
       "districtId": null,
-      "price": 87,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "price": 90.2,
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -11063,7 +11063,7 @@
       "regionId": "tr-07",
       "districtId": null,
       "price": 77.17,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -11110,8 +11110,8 @@
       "fuelId": "motorin",
       "regionId": "tr-07",
       "districtId": null,
-      "price": 88.31,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "price": 91.52,
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -11463,7 +11463,7 @@
       "regionId": "tr-08",
       "districtId": null,
       "price": 76.82,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -11510,8 +11510,8 @@
       "fuelId": "motorin",
       "regionId": "tr-08",
       "districtId": null,
-      "price": 87.91,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "price": 91.12,
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -11567,7 +11567,7 @@
       "regionId": "tr-09",
       "districtId": null,
       "price": 76.42,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -11614,8 +11614,8 @@
       "fuelId": "motorin",
       "regionId": "tr-09",
       "districtId": null,
-      "price": 87.54,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "price": 90.72,
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -11895,7 +11895,7 @@
       "regionId": "tr-10",
       "districtId": null,
       "price": 76.52,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -11942,8 +11942,8 @@
       "fuelId": "motorin",
       "regionId": "tr-10",
       "districtId": null,
-      "price": 87.63,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "price": 90.82,
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -12191,7 +12191,7 @@
       "regionId": "tr-11",
       "districtId": null,
       "price": 75.89,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -12238,8 +12238,8 @@
       "fuelId": "motorin",
       "regionId": "tr-11",
       "districtId": null,
-      "price": 86.75,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "price": 90.02,
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -12359,7 +12359,7 @@
       "regionId": "tr-12",
       "districtId": null,
       "price": 77.49,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -12406,8 +12406,8 @@
       "fuelId": "motorin",
       "regionId": "tr-12",
       "districtId": null,
-      "price": 88.67,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "price": 91.92,
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -12463,7 +12463,7 @@
       "regionId": "tr-13",
       "districtId": null,
       "price": 77.54,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -12510,8 +12510,8 @@
       "fuelId": "motorin",
       "regionId": "tr-13",
       "districtId": null,
-      "price": 88.73,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "price": 91.92,
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -12591,7 +12591,7 @@
       "regionId": "tr-14",
       "districtId": null,
       "price": 76.01,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -12638,8 +12638,8 @@
       "fuelId": "motorin",
       "regionId": "tr-14",
       "districtId": null,
-      "price": 86.87,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "price": 90.02,
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -12743,7 +12743,7 @@
       "regionId": "tr-15",
       "districtId": null,
       "price": 76.98,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -12790,8 +12790,8 @@
       "fuelId": "motorin",
       "regionId": "tr-15",
       "districtId": null,
-      "price": 88.15,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "price": 91.42,
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -12943,7 +12943,7 @@
       "regionId": "tr-16",
       "districtId": null,
       "price": 76.01,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -12990,8 +12990,8 @@
       "fuelId": "motorin",
       "regionId": "tr-16",
       "districtId": null,
-      "price": 86.89,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "price": 90.12,
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -13311,7 +13311,7 @@
       "regionId": "tr-17",
       "districtId": null,
       "price": 76.58,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -13358,8 +13358,8 @@
       "fuelId": "motorin",
       "regionId": "tr-17",
       "districtId": null,
-      "price": 87.67,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "price": 90.82,
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -13551,7 +13551,7 @@
       "regionId": "tr-18",
       "districtId": null,
       "price": 76.33,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -13598,8 +13598,8 @@
       "fuelId": "motorin",
       "regionId": "tr-18",
       "districtId": null,
-      "price": 87.41,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "price": 90.62,
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -13703,7 +13703,7 @@
       "regionId": "tr-19",
       "districtId": null,
       "price": 76.53,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -13750,8 +13750,8 @@
       "fuelId": "motorin",
       "regionId": "tr-19",
       "districtId": null,
-      "price": 87.58,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "price": 90.82,
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -13879,7 +13879,7 @@
       "regionId": "tr-20",
       "districtId": null,
       "price": 76.68,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -13926,8 +13926,8 @@
       "fuelId": "motorin",
       "regionId": "tr-20",
       "districtId": null,
-      "price": 87.82,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "price": 91.02,
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -14127,7 +14127,7 @@
       "regionId": "tr-21",
       "districtId": null,
       "price": 77.39,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -14174,8 +14174,8 @@
       "fuelId": "motorin",
       "regionId": "tr-21",
       "districtId": null,
-      "price": 88.58,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "price": 91.82,
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -14319,7 +14319,7 @@
       "regionId": "tr-22",
       "districtId": null,
       "price": 76.05,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -14366,8 +14366,8 @@
       "fuelId": "motorin",
       "regionId": "tr-22",
       "districtId": null,
-      "price": 87.15,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "price": 90.32,
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -14487,7 +14487,7 @@
       "regionId": "tr-23",
       "districtId": null,
       "price": 77.54,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -14534,8 +14534,8 @@
       "fuelId": "motorin",
       "regionId": "tr-23",
       "districtId": null,
-      "price": 88.71,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "price": 91.82,
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -14591,7 +14591,7 @@
       "regionId": "tr-24",
       "districtId": null,
       "price": 76.93,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -14638,8 +14638,8 @@
       "fuelId": "motorin",
       "regionId": "tr-24",
       "districtId": null,
-      "price": 88.03,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "price": 91.22,
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -14727,7 +14727,7 @@
       "regionId": "tr-25",
       "districtId": null,
       "price": 76.98,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -14774,8 +14774,8 @@
       "fuelId": "motorin",
       "regionId": "tr-25",
       "districtId": null,
-      "price": 88.09,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "price": 91.22,
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -14927,7 +14927,7 @@
       "regionId": "tr-26",
       "districtId": null,
       "price": 76.2,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -14974,8 +14974,8 @@
       "fuelId": "motorin",
       "regionId": "tr-26",
       "districtId": null,
-      "price": 87.08,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "price": 90.22,
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -15127,7 +15127,7 @@
       "regionId": "tr-27",
       "districtId": null,
       "price": 76.9,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -15174,8 +15174,8 @@
       "fuelId": "motorin",
       "regionId": "tr-27",
       "districtId": null,
-      "price": 87.96,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "price": 91.12,
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -15295,7 +15295,7 @@
       "regionId": "tr-28",
       "districtId": null,
       "price": 76.74,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -15342,8 +15342,8 @@
       "fuelId": "motorin",
       "regionId": "tr-28",
       "districtId": null,
-      "price": 87.85,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "price": 91.02,
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -15447,7 +15447,7 @@
       "regionId": "tr-29",
       "districtId": null,
       "price": 76.7,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -15494,8 +15494,8 @@
       "fuelId": "motorin",
       "regionId": "tr-29",
       "districtId": null,
-      "price": 87.79,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "price": 90.92,
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -15575,7 +15575,7 @@
       "regionId": "tr-30",
       "districtId": null,
       "price": 77.55,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -15614,8 +15614,8 @@
       "fuelId": "motorin",
       "regionId": "tr-30",
       "districtId": null,
-      "price": 88.73,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "price": 91.92,
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -15679,7 +15679,7 @@
       "regionId": "tr-31",
       "districtId": null,
       "price": 76.66,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -15726,8 +15726,8 @@
       "fuelId": "motorin",
       "regionId": "tr-31",
       "districtId": null,
-      "price": 87.75,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "price": 90.92,
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -15951,7 +15951,7 @@
       "regionId": "tr-32",
       "districtId": null,
       "price": 77.03,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -15998,8 +15998,8 @@
       "fuelId": "motorin",
       "regionId": "tr-32",
       "districtId": null,
-      "price": 88.21,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "price": 91.42,
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -16119,7 +16119,7 @@
       "regionId": "tr-33",
       "districtId": null,
       "price": 76.75,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -16166,8 +16166,8 @@
       "fuelId": "motorin",
       "regionId": "tr-33",
       "districtId": null,
-      "price": 87.82,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "price": 91.02,
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -16415,7 +16415,7 @@
       "regionId": "tr-34-anadolu",
       "districtId": null,
       "price": 74.77,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -16462,8 +16462,8 @@
       "fuelId": "motorin",
       "regionId": "tr-34-anadolu",
       "districtId": null,
-      "price": 85.78,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "price": 88.92,
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -16807,7 +16807,7 @@
       "regionId": "tr-34-avrupa",
       "districtId": null,
       "price": 74.92,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -16854,8 +16854,8 @@
       "fuelId": "motorin",
       "regionId": "tr-34-avrupa",
       "districtId": null,
-      "price": 85.91,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "price": 89.12,
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -17463,7 +17463,7 @@
       "regionId": "tr-35",
       "districtId": null,
       "price": 76.21,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -17510,8 +17510,8 @@
       "fuelId": "motorin",
       "regionId": "tr-35",
       "districtId": null,
-      "price": 87.31,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "price": 90.43,
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -18055,7 +18055,7 @@
       "regionId": "tr-36",
       "districtId": null,
       "price": 76.99,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -18102,8 +18102,8 @@
       "fuelId": "motorin",
       "regionId": "tr-36",
       "districtId": null,
-      "price": 88.09,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "price": 91.32,
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -18159,7 +18159,7 @@
       "regionId": "tr-37",
       "districtId": null,
       "price": 76.63,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -18206,8 +18206,8 @@
       "fuelId": "motorin",
       "regionId": "tr-37",
       "districtId": null,
-      "price": 87.68,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "price": 90.92,
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -18311,7 +18311,7 @@
       "regionId": "tr-38",
       "districtId": null,
       "price": 76.93,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -18358,8 +18358,8 @@
       "fuelId": "motorin",
       "regionId": "tr-38",
       "districtId": null,
-      "price": 88.01,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "price": 91.22,
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -18551,7 +18551,7 @@
       "regionId": "tr-39",
       "districtId": null,
       "price": 76.04,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -18598,8 +18598,8 @@
       "fuelId": "motorin",
       "regionId": "tr-39",
       "districtId": null,
-      "price": 87.13,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "price": 90.32,
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -18727,7 +18727,7 @@
       "regionId": "tr-40",
       "districtId": null,
       "price": 76.27,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -18774,8 +18774,8 @@
       "fuelId": "motorin",
       "regionId": "tr-40",
       "districtId": null,
-      "price": 87.36,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "price": 90.52,
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -18855,7 +18855,7 @@
       "regionId": "tr-41",
       "districtId": null,
       "price": 75.37,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -18902,8 +18902,8 @@
       "fuelId": "motorin",
       "regionId": "tr-41",
       "districtId": null,
-      "price": 86.25,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "price": 89.42,
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -19167,7 +19167,7 @@
       "regionId": "tr-42",
       "districtId": null,
       "price": 76.94,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -19214,8 +19214,8 @@
       "fuelId": "motorin",
       "regionId": "tr-42",
       "districtId": null,
-      "price": 88.16,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "price": 91.32,
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -19535,7 +19535,7 @@
       "regionId": "tr-43",
       "districtId": null,
       "price": 76.88,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -19582,8 +19582,8 @@
       "fuelId": "motorin",
       "regionId": "tr-43",
       "districtId": null,
-      "price": 87.76,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "price": 90.92,
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -19711,7 +19711,7 @@
       "regionId": "tr-44",
       "districtId": null,
       "price": 77.1,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -19758,8 +19758,8 @@
       "fuelId": "motorin",
       "regionId": "tr-44",
       "districtId": null,
-      "price": 88.19,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "price": 91.32,
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -19815,7 +19815,7 @@
       "regionId": "tr-45",
       "districtId": null,
       "price": 76.29,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -19862,8 +19862,8 @@
       "fuelId": "motorin",
       "regionId": "tr-45",
       "districtId": null,
-      "price": 87.38,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "price": 90.52,
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -20175,7 +20175,7 @@
       "regionId": "tr-46",
       "districtId": null,
       "price": 76.88,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -20222,8 +20222,8 @@
       "fuelId": "motorin",
       "regionId": "tr-46",
       "districtId": null,
-      "price": 87.99,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "price": 91.22,
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -20399,7 +20399,7 @@
       "regionId": "tr-47",
       "districtId": null,
       "price": 77.41,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -20446,8 +20446,8 @@
       "fuelId": "motorin",
       "regionId": "tr-47",
       "districtId": null,
-      "price": 88.59,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "price": 91.82,
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -20567,7 +20567,7 @@
       "regionId": "tr-48",
       "districtId": null,
       "price": 76.69,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -20614,8 +20614,8 @@
       "fuelId": "motorin",
       "regionId": "tr-48",
       "districtId": null,
-      "price": 87.81,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "price": 91.02,
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -20879,7 +20879,7 @@
       "regionId": "tr-49",
       "districtId": null,
       "price": 77.54,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -20926,8 +20926,8 @@
       "fuelId": "motorin",
       "regionId": "tr-49",
       "districtId": null,
-      "price": 88.71,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "price": 91.82,
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -20983,7 +20983,7 @@
       "regionId": "tr-50",
       "districtId": null,
       "price": 76.83,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -21030,8 +21030,8 @@
       "fuelId": "motorin",
       "regionId": "tr-50",
       "districtId": null,
-      "price": 87.92,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "price": 91.12,
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -21159,7 +21159,7 @@
       "regionId": "tr-51",
       "districtId": null,
       "price": 76.75,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -21206,8 +21206,8 @@
       "fuelId": "motorin",
       "regionId": "tr-51",
       "districtId": null,
-      "price": 87.83,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "price": 91.02,
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -21287,7 +21287,7 @@
       "regionId": "tr-52",
       "districtId": null,
       "price": 76.54,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -21334,8 +21334,8 @@
       "fuelId": "motorin",
       "regionId": "tr-52",
       "districtId": null,
-      "price": 87.58,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "price": 90.82,
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -21463,7 +21463,7 @@
       "regionId": "tr-53",
       "districtId": null,
       "price": 76.68,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -21510,8 +21510,8 @@
       "fuelId": "motorin",
       "regionId": "tr-53",
       "districtId": null,
-      "price": 87.77,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "price": 90.92,
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -21615,7 +21615,7 @@
       "regionId": "tr-54",
       "districtId": null,
       "price": 75.69,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -21662,8 +21662,8 @@
       "fuelId": "motorin",
       "regionId": "tr-54",
       "districtId": null,
-      "price": 86.55,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "price": 89.72,
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -21935,7 +21935,7 @@
       "regionId": "tr-55",
       "districtId": null,
       "price": 76.51,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -21982,8 +21982,8 @@
       "fuelId": "motorin",
       "regionId": "tr-55",
       "districtId": null,
-      "price": 87.57,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "price": 90.82,
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -22279,7 +22279,7 @@
       "regionId": "tr-56",
       "districtId": null,
       "price": 77.44,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -22326,8 +22326,8 @@
       "fuelId": "motorin",
       "regionId": "tr-56",
       "districtId": null,
-      "price": 88.62,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "price": 91.82,
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -22383,7 +22383,7 @@
       "regionId": "tr-57",
       "districtId": null,
       "price": 76.57,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -22430,8 +22430,8 @@
       "fuelId": "motorin",
       "regionId": "tr-57",
       "districtId": null,
-      "price": 87.63,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "price": 90.82,
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -22511,7 +22511,7 @@
       "regionId": "tr-58",
       "districtId": null,
       "price": 76.93,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -22558,8 +22558,8 @@
       "fuelId": "motorin",
       "regionId": "tr-58",
       "districtId": null,
-      "price": 87.99,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "price": 91.22,
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -22727,7 +22727,7 @@
       "regionId": "tr-59",
       "districtId": null,
       "price": 75.64,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -22774,8 +22774,8 @@
       "fuelId": "motorin",
       "regionId": "tr-59",
       "districtId": null,
-      "price": 86.73,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "price": 89.92,
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -22975,7 +22975,7 @@
       "regionId": "tr-60",
       "districtId": null,
       "price": 76.57,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -23022,8 +23022,8 @@
       "fuelId": "motorin",
       "regionId": "tr-60",
       "districtId": null,
-      "price": 87.63,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "price": 90.82,
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -23167,7 +23167,7 @@
       "regionId": "tr-61",
       "districtId": null,
       "price": 76.67,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -23214,8 +23214,8 @@
       "fuelId": "motorin",
       "regionId": "tr-61",
       "districtId": null,
-      "price": 87.76,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "price": 90.92,
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -23367,7 +23367,7 @@
       "regionId": "tr-62",
       "districtId": null,
       "price": 77.52,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -23414,8 +23414,8 @@
       "fuelId": "motorin",
       "regionId": "tr-62",
       "districtId": null,
-      "price": 88.67,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "price": 91.82,
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -23471,7 +23471,7 @@
       "regionId": "tr-63",
       "districtId": null,
       "price": 77.08,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -23518,8 +23518,8 @@
       "fuelId": "motorin",
       "regionId": "tr-63",
       "districtId": null,
-      "price": 88.17,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "price": 91.32,
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -23647,7 +23647,7 @@
       "regionId": "tr-64",
       "districtId": null,
       "price": 76.69,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -23694,8 +23694,8 @@
       "fuelId": "motorin",
       "regionId": "tr-64",
       "districtId": null,
-      "price": 87.79,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "price": 91.02,
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -23799,7 +23799,7 @@
       "regionId": "tr-65",
       "districtId": null,
       "price": 77.51,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -23846,8 +23846,8 @@
       "fuelId": "motorin",
       "regionId": "tr-65",
       "districtId": null,
-      "price": 88.63,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "price": 91.82,
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -23967,7 +23967,7 @@
       "regionId": "tr-66",
       "districtId": null,
       "price": 76.61,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -24014,8 +24014,8 @@
       "fuelId": "motorin",
       "regionId": "tr-66",
       "districtId": null,
-      "price": 87.69,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "price": 90.82,
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -24159,7 +24159,7 @@
       "regionId": "tr-67",
       "districtId": null,
       "price": 76.2,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -24206,8 +24206,8 @@
       "fuelId": "motorin",
       "regionId": "tr-67",
       "districtId": null,
-      "price": 87.08,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "price": 90.22,
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -24351,7 +24351,7 @@
       "regionId": "tr-68",
       "districtId": null,
       "price": 76.83,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -24398,8 +24398,8 @@
       "fuelId": "motorin",
       "regionId": "tr-68",
       "districtId": null,
-      "price": 87.9,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "price": 91.12,
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -24479,7 +24479,7 @@
       "regionId": "tr-69",
       "districtId": null,
       "price": 76.69,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -24526,8 +24526,8 @@
       "fuelId": "motorin",
       "regionId": "tr-69",
       "districtId": null,
-      "price": 87.79,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "price": 91.12,
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -24583,7 +24583,7 @@
       "regionId": "tr-70",
       "districtId": null,
       "price": 76.81,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -24630,8 +24630,8 @@
       "fuelId": "motorin",
       "regionId": "tr-70",
       "districtId": null,
-      "price": 87.9,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "price": 91.12,
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -24711,7 +24711,7 @@
       "regionId": "tr-71",
       "districtId": null,
       "price": 76.23,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -24758,8 +24758,8 @@
       "fuelId": "motorin",
       "regionId": "tr-71",
       "districtId": null,
-      "price": 87.3,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "price": 90.52,
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -24839,7 +24839,7 @@
       "regionId": "tr-72",
       "districtId": null,
       "price": 77.4,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -24886,8 +24886,8 @@
       "fuelId": "motorin",
       "regionId": "tr-72",
       "districtId": null,
-      "price": 88.58,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "price": 91.82,
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -24943,7 +24943,7 @@
       "regionId": "tr-73",
       "districtId": null,
       "price": 77.52,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -24990,8 +24990,8 @@
       "fuelId": "motorin",
       "regionId": "tr-73",
       "districtId": null,
-      "price": 88.71,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "price": 91.92,
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -25063,7 +25063,7 @@
       "regionId": "tr-74",
       "districtId": null,
       "price": 76.24,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -25110,8 +25110,8 @@
       "fuelId": "motorin",
       "regionId": "tr-74",
       "districtId": null,
-      "price": 87.13,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "price": 90.42,
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -25167,7 +25167,7 @@
       "regionId": "tr-75",
       "districtId": null,
       "price": 76.99,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -25214,8 +25214,8 @@
       "fuelId": "motorin",
       "regionId": "tr-75",
       "districtId": null,
-      "price": 88.1,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "price": 91.32,
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -25271,7 +25271,7 @@
       "regionId": "tr-76",
       "districtId": null,
       "price": 77.47,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -25318,8 +25318,8 @@
       "fuelId": "motorin",
       "regionId": "tr-76",
       "districtId": null,
-      "price": 88.56,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "price": 91.82,
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -25375,7 +25375,7 @@
       "regionId": "tr-77",
       "districtId": null,
       "price": 75.65,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -25422,8 +25422,8 @@
       "fuelId": "motorin",
       "regionId": "tr-77",
       "districtId": null,
-      "price": 86.53,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "price": 89.72,
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -25527,7 +25527,7 @@
       "regionId": "tr-78",
       "districtId": null,
       "price": 76.26,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -25574,8 +25574,8 @@
       "fuelId": "motorin",
       "regionId": "tr-78",
       "districtId": null,
-      "price": 87.14,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "price": 90.42,
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -25631,7 +25631,7 @@
       "regionId": "tr-79",
       "districtId": null,
       "price": 76.63,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -25678,8 +25678,8 @@
       "fuelId": "motorin",
       "regionId": "tr-79",
       "districtId": null,
-      "price": 87.73,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "price": 90.92,
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -25735,7 +25735,7 @@
       "regionId": "tr-80",
       "districtId": null,
       "price": 76.64,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -25782,8 +25782,8 @@
       "fuelId": "motorin",
       "regionId": "tr-80",
       "districtId": null,
-      "price": 87.74,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "price": 90.92,
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -25879,7 +25879,7 @@
       "regionId": "tr-81",
       "districtId": null,
       "price": 75.85,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -25926,8 +25926,8 @@
       "fuelId": "motorin",
       "regionId": "tr-81",
       "districtId": null,
-      "price": 86.72,
-      "updatedAt": "2026-12-21T16:53:33.039Z"
+      "price": 89.92,
+      "updatedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "opet",
@@ -26026,33 +26026,927 @@
       "updatedAt": "2026-12-21T16:53:33.039Z"
     }
   ],
-  "previousGeneratedAt": "2026-12-21T10:57:36.501Z",
-  "changes": [],
+  "previousGeneratedAt": "2026-12-21T16:53:33.039Z",
+  "changes": [
+    {
+      "brandId": "aytemiz",
+      "fuelId": "motorin",
+      "regionId": "tr-01",
+      "districtId": null,
+      "oldPrice": 87.83,
+      "newPrice": 91.02,
+      "change": 3.19,
+      "changePercent": 3.63,
+      "changedAt": "2026-12-22T04:55:58.363Z"
+    },
+    {
+      "brandId": "aytemiz",
+      "fuelId": "motorin",
+      "regionId": "tr-02",
+      "districtId": null,
+      "oldPrice": 88.2,
+      "newPrice": 91.42,
+      "change": 3.22,
+      "changePercent": 3.65,
+      "changedAt": "2026-12-22T04:55:58.363Z"
+    },
+    {
+      "brandId": "aytemiz",
+      "fuelId": "motorin",
+      "regionId": "tr-03",
+      "districtId": null,
+      "oldPrice": 88.25,
+      "newPrice": 91.42,
+      "change": 3.17,
+      "changePercent": 3.59,
+      "changedAt": "2026-12-22T04:55:58.363Z"
+    },
+    {
+      "brandId": "aytemiz",
+      "fuelId": "motorin",
+      "regionId": "tr-04",
+      "districtId": null,
+      "oldPrice": 88.57,
+      "newPrice": 91.82,
+      "change": 3.25,
+      "changePercent": 3.67,
+      "changedAt": "2026-12-22T04:55:58.363Z"
+    },
+    {
+      "brandId": "aytemiz",
+      "fuelId": "motorin",
+      "regionId": "tr-05",
+      "districtId": null,
+      "oldPrice": 87.58,
+      "newPrice": 90.82,
+      "change": 3.24,
+      "changePercent": 3.7,
+      "changedAt": "2026-12-22T04:55:58.363Z"
+    },
+    {
+      "brandId": "aytemiz",
+      "fuelId": "motorin",
+      "regionId": "tr-06",
+      "districtId": null,
+      "oldPrice": 87,
+      "newPrice": 90.2,
+      "change": 3.2,
+      "changePercent": 3.68,
+      "changedAt": "2026-12-22T04:55:58.363Z"
+    },
+    {
+      "brandId": "aytemiz",
+      "fuelId": "motorin",
+      "regionId": "tr-07",
+      "districtId": null,
+      "oldPrice": 88.31,
+      "newPrice": 91.52,
+      "change": 3.21,
+      "changePercent": 3.63,
+      "changedAt": "2026-12-22T04:55:58.363Z"
+    },
+    {
+      "brandId": "aytemiz",
+      "fuelId": "motorin",
+      "regionId": "tr-08",
+      "districtId": null,
+      "oldPrice": 87.91,
+      "newPrice": 91.12,
+      "change": 3.21,
+      "changePercent": 3.65,
+      "changedAt": "2026-12-22T04:55:58.363Z"
+    },
+    {
+      "brandId": "aytemiz",
+      "fuelId": "motorin",
+      "regionId": "tr-09",
+      "districtId": null,
+      "oldPrice": 87.54,
+      "newPrice": 90.72,
+      "change": 3.18,
+      "changePercent": 3.63,
+      "changedAt": "2026-12-22T04:55:58.363Z"
+    },
+    {
+      "brandId": "aytemiz",
+      "fuelId": "motorin",
+      "regionId": "tr-10",
+      "districtId": null,
+      "oldPrice": 87.63,
+      "newPrice": 90.82,
+      "change": 3.19,
+      "changePercent": 3.64,
+      "changedAt": "2026-12-22T04:55:58.363Z"
+    },
+    {
+      "brandId": "aytemiz",
+      "fuelId": "motorin",
+      "regionId": "tr-11",
+      "districtId": null,
+      "oldPrice": 86.75,
+      "newPrice": 90.02,
+      "change": 3.27,
+      "changePercent": 3.77,
+      "changedAt": "2026-12-22T04:55:58.363Z"
+    },
+    {
+      "brandId": "aytemiz",
+      "fuelId": "motorin",
+      "regionId": "tr-12",
+      "districtId": null,
+      "oldPrice": 88.67,
+      "newPrice": 91.92,
+      "change": 3.25,
+      "changePercent": 3.67,
+      "changedAt": "2026-12-22T04:55:58.363Z"
+    },
+    {
+      "brandId": "aytemiz",
+      "fuelId": "motorin",
+      "regionId": "tr-13",
+      "districtId": null,
+      "oldPrice": 88.73,
+      "newPrice": 91.92,
+      "change": 3.19,
+      "changePercent": 3.6,
+      "changedAt": "2026-12-22T04:55:58.363Z"
+    },
+    {
+      "brandId": "aytemiz",
+      "fuelId": "motorin",
+      "regionId": "tr-14",
+      "districtId": null,
+      "oldPrice": 86.87,
+      "newPrice": 90.02,
+      "change": 3.15,
+      "changePercent": 3.63,
+      "changedAt": "2026-12-22T04:55:58.363Z"
+    },
+    {
+      "brandId": "aytemiz",
+      "fuelId": "motorin",
+      "regionId": "tr-15",
+      "districtId": null,
+      "oldPrice": 88.15,
+      "newPrice": 91.42,
+      "change": 3.27,
+      "changePercent": 3.71,
+      "changedAt": "2026-12-22T04:55:58.363Z"
+    },
+    {
+      "brandId": "aytemiz",
+      "fuelId": "motorin",
+      "regionId": "tr-16",
+      "districtId": null,
+      "oldPrice": 86.89,
+      "newPrice": 90.12,
+      "change": 3.23,
+      "changePercent": 3.72,
+      "changedAt": "2026-12-22T04:55:58.363Z"
+    },
+    {
+      "brandId": "aytemiz",
+      "fuelId": "motorin",
+      "regionId": "tr-17",
+      "districtId": null,
+      "oldPrice": 87.67,
+      "newPrice": 90.82,
+      "change": 3.15,
+      "changePercent": 3.59,
+      "changedAt": "2026-12-22T04:55:58.363Z"
+    },
+    {
+      "brandId": "aytemiz",
+      "fuelId": "motorin",
+      "regionId": "tr-18",
+      "districtId": null,
+      "oldPrice": 87.41,
+      "newPrice": 90.62,
+      "change": 3.21,
+      "changePercent": 3.67,
+      "changedAt": "2026-12-22T04:55:58.363Z"
+    },
+    {
+      "brandId": "aytemiz",
+      "fuelId": "motorin",
+      "regionId": "tr-19",
+      "districtId": null,
+      "oldPrice": 87.58,
+      "newPrice": 90.82,
+      "change": 3.24,
+      "changePercent": 3.7,
+      "changedAt": "2026-12-22T04:55:58.363Z"
+    },
+    {
+      "brandId": "aytemiz",
+      "fuelId": "motorin",
+      "regionId": "tr-20",
+      "districtId": null,
+      "oldPrice": 87.82,
+      "newPrice": 91.02,
+      "change": 3.2,
+      "changePercent": 3.64,
+      "changedAt": "2026-12-22T04:55:58.363Z"
+    },
+    {
+      "brandId": "aytemiz",
+      "fuelId": "motorin",
+      "regionId": "tr-21",
+      "districtId": null,
+      "oldPrice": 88.58,
+      "newPrice": 91.82,
+      "change": 3.24,
+      "changePercent": 3.66,
+      "changedAt": "2026-12-22T04:55:58.363Z"
+    },
+    {
+      "brandId": "aytemiz",
+      "fuelId": "motorin",
+      "regionId": "tr-22",
+      "districtId": null,
+      "oldPrice": 87.15,
+      "newPrice": 90.32,
+      "change": 3.17,
+      "changePercent": 3.64,
+      "changedAt": "2026-12-22T04:55:58.363Z"
+    },
+    {
+      "brandId": "aytemiz",
+      "fuelId": "motorin",
+      "regionId": "tr-23",
+      "districtId": null,
+      "oldPrice": 88.71,
+      "newPrice": 91.82,
+      "change": 3.11,
+      "changePercent": 3.51,
+      "changedAt": "2026-12-22T04:55:58.363Z"
+    },
+    {
+      "brandId": "aytemiz",
+      "fuelId": "motorin",
+      "regionId": "tr-24",
+      "districtId": null,
+      "oldPrice": 88.03,
+      "newPrice": 91.22,
+      "change": 3.19,
+      "changePercent": 3.62,
+      "changedAt": "2026-12-22T04:55:58.363Z"
+    },
+    {
+      "brandId": "aytemiz",
+      "fuelId": "motorin",
+      "regionId": "tr-25",
+      "districtId": null,
+      "oldPrice": 88.09,
+      "newPrice": 91.22,
+      "change": 3.13,
+      "changePercent": 3.55,
+      "changedAt": "2026-12-22T04:55:58.363Z"
+    },
+    {
+      "brandId": "aytemiz",
+      "fuelId": "motorin",
+      "regionId": "tr-26",
+      "districtId": null,
+      "oldPrice": 87.08,
+      "newPrice": 90.22,
+      "change": 3.14,
+      "changePercent": 3.61,
+      "changedAt": "2026-12-22T04:55:58.363Z"
+    },
+    {
+      "brandId": "aytemiz",
+      "fuelId": "motorin",
+      "regionId": "tr-27",
+      "districtId": null,
+      "oldPrice": 87.96,
+      "newPrice": 91.12,
+      "change": 3.16,
+      "changePercent": 3.59,
+      "changedAt": "2026-12-22T04:55:58.363Z"
+    },
+    {
+      "brandId": "aytemiz",
+      "fuelId": "motorin",
+      "regionId": "tr-28",
+      "districtId": null,
+      "oldPrice": 87.85,
+      "newPrice": 91.02,
+      "change": 3.17,
+      "changePercent": 3.61,
+      "changedAt": "2026-12-22T04:55:58.363Z"
+    },
+    {
+      "brandId": "aytemiz",
+      "fuelId": "motorin",
+      "regionId": "tr-29",
+      "districtId": null,
+      "oldPrice": 87.79,
+      "newPrice": 90.92,
+      "change": 3.13,
+      "changePercent": 3.57,
+      "changedAt": "2026-12-22T04:55:58.363Z"
+    },
+    {
+      "brandId": "aytemiz",
+      "fuelId": "motorin",
+      "regionId": "tr-30",
+      "districtId": null,
+      "oldPrice": 88.73,
+      "newPrice": 91.92,
+      "change": 3.19,
+      "changePercent": 3.6,
+      "changedAt": "2026-12-22T04:55:58.363Z"
+    },
+    {
+      "brandId": "aytemiz",
+      "fuelId": "motorin",
+      "regionId": "tr-31",
+      "districtId": null,
+      "oldPrice": 87.75,
+      "newPrice": 90.92,
+      "change": 3.17,
+      "changePercent": 3.61,
+      "changedAt": "2026-12-22T04:55:58.363Z"
+    },
+    {
+      "brandId": "aytemiz",
+      "fuelId": "motorin",
+      "regionId": "tr-32",
+      "districtId": null,
+      "oldPrice": 88.21,
+      "newPrice": 91.42,
+      "change": 3.21,
+      "changePercent": 3.64,
+      "changedAt": "2026-12-22T04:55:58.363Z"
+    },
+    {
+      "brandId": "aytemiz",
+      "fuelId": "motorin",
+      "regionId": "tr-33",
+      "districtId": null,
+      "oldPrice": 87.82,
+      "newPrice": 91.02,
+      "change": 3.2,
+      "changePercent": 3.64,
+      "changedAt": "2026-12-22T04:55:58.363Z"
+    },
+    {
+      "brandId": "aytemiz",
+      "fuelId": "motorin",
+      "regionId": "tr-34-anadolu",
+      "districtId": null,
+      "oldPrice": 85.78,
+      "newPrice": 88.92,
+      "change": 3.14,
+      "changePercent": 3.66,
+      "changedAt": "2026-12-22T04:55:58.363Z"
+    },
+    {
+      "brandId": "aytemiz",
+      "fuelId": "motorin",
+      "regionId": "tr-34-avrupa",
+      "districtId": null,
+      "oldPrice": 85.91,
+      "newPrice": 89.12,
+      "change": 3.21,
+      "changePercent": 3.74,
+      "changedAt": "2026-12-22T04:55:58.363Z"
+    },
+    {
+      "brandId": "aytemiz",
+      "fuelId": "motorin",
+      "regionId": "tr-35",
+      "districtId": null,
+      "oldPrice": 87.31,
+      "newPrice": 90.43,
+      "change": 3.12,
+      "changePercent": 3.57,
+      "changedAt": "2026-12-22T04:55:58.363Z"
+    },
+    {
+      "brandId": "aytemiz",
+      "fuelId": "motorin",
+      "regionId": "tr-36",
+      "districtId": null,
+      "oldPrice": 88.09,
+      "newPrice": 91.32,
+      "change": 3.23,
+      "changePercent": 3.67,
+      "changedAt": "2026-12-22T04:55:58.363Z"
+    },
+    {
+      "brandId": "aytemiz",
+      "fuelId": "motorin",
+      "regionId": "tr-37",
+      "districtId": null,
+      "oldPrice": 87.68,
+      "newPrice": 90.92,
+      "change": 3.24,
+      "changePercent": 3.7,
+      "changedAt": "2026-12-22T04:55:58.363Z"
+    },
+    {
+      "brandId": "aytemiz",
+      "fuelId": "motorin",
+      "regionId": "tr-38",
+      "districtId": null,
+      "oldPrice": 88.01,
+      "newPrice": 91.22,
+      "change": 3.21,
+      "changePercent": 3.65,
+      "changedAt": "2026-12-22T04:55:58.363Z"
+    },
+    {
+      "brandId": "aytemiz",
+      "fuelId": "motorin",
+      "regionId": "tr-39",
+      "districtId": null,
+      "oldPrice": 87.13,
+      "newPrice": 90.32,
+      "change": 3.19,
+      "changePercent": 3.66,
+      "changedAt": "2026-12-22T04:55:58.363Z"
+    },
+    {
+      "brandId": "aytemiz",
+      "fuelId": "motorin",
+      "regionId": "tr-40",
+      "districtId": null,
+      "oldPrice": 87.36,
+      "newPrice": 90.52,
+      "change": 3.16,
+      "changePercent": 3.62,
+      "changedAt": "2026-12-22T04:55:58.363Z"
+    },
+    {
+      "brandId": "aytemiz",
+      "fuelId": "motorin",
+      "regionId": "tr-41",
+      "districtId": null,
+      "oldPrice": 86.25,
+      "newPrice": 89.42,
+      "change": 3.17,
+      "changePercent": 3.68,
+      "changedAt": "2026-12-22T04:55:58.363Z"
+    },
+    {
+      "brandId": "aytemiz",
+      "fuelId": "motorin",
+      "regionId": "tr-42",
+      "districtId": null,
+      "oldPrice": 88.16,
+      "newPrice": 91.32,
+      "change": 3.16,
+      "changePercent": 3.58,
+      "changedAt": "2026-12-22T04:55:58.363Z"
+    },
+    {
+      "brandId": "aytemiz",
+      "fuelId": "motorin",
+      "regionId": "tr-43",
+      "districtId": null,
+      "oldPrice": 87.76,
+      "newPrice": 90.92,
+      "change": 3.16,
+      "changePercent": 3.6,
+      "changedAt": "2026-12-22T04:55:58.363Z"
+    },
+    {
+      "brandId": "aytemiz",
+      "fuelId": "motorin",
+      "regionId": "tr-44",
+      "districtId": null,
+      "oldPrice": 88.19,
+      "newPrice": 91.32,
+      "change": 3.13,
+      "changePercent": 3.55,
+      "changedAt": "2026-12-22T04:55:58.363Z"
+    },
+    {
+      "brandId": "aytemiz",
+      "fuelId": "motorin",
+      "regionId": "tr-45",
+      "districtId": null,
+      "oldPrice": 87.38,
+      "newPrice": 90.52,
+      "change": 3.14,
+      "changePercent": 3.59,
+      "changedAt": "2026-12-22T04:55:58.363Z"
+    },
+    {
+      "brandId": "aytemiz",
+      "fuelId": "motorin",
+      "regionId": "tr-46",
+      "districtId": null,
+      "oldPrice": 87.99,
+      "newPrice": 91.22,
+      "change": 3.23,
+      "changePercent": 3.67,
+      "changedAt": "2026-12-22T04:55:58.363Z"
+    },
+    {
+      "brandId": "aytemiz",
+      "fuelId": "motorin",
+      "regionId": "tr-47",
+      "districtId": null,
+      "oldPrice": 88.59,
+      "newPrice": 91.82,
+      "change": 3.23,
+      "changePercent": 3.65,
+      "changedAt": "2026-12-22T04:55:58.363Z"
+    },
+    {
+      "brandId": "aytemiz",
+      "fuelId": "motorin",
+      "regionId": "tr-48",
+      "districtId": null,
+      "oldPrice": 87.81,
+      "newPrice": 91.02,
+      "change": 3.21,
+      "changePercent": 3.66,
+      "changedAt": "2026-12-22T04:55:58.363Z"
+    },
+    {
+      "brandId": "aytemiz",
+      "fuelId": "motorin",
+      "regionId": "tr-49",
+      "districtId": null,
+      "oldPrice": 88.71,
+      "newPrice": 91.82,
+      "change": 3.11,
+      "changePercent": 3.51,
+      "changedAt": "2026-12-22T04:55:58.363Z"
+    },
+    {
+      "brandId": "aytemiz",
+      "fuelId": "motorin",
+      "regionId": "tr-50",
+      "districtId": null,
+      "oldPrice": 87.92,
+      "newPrice": 91.12,
+      "change": 3.2,
+      "changePercent": 3.64,
+      "changedAt": "2026-12-22T04:55:58.363Z"
+    },
+    {
+      "brandId": "aytemiz",
+      "fuelId": "motorin",
+      "regionId": "tr-51",
+      "districtId": null,
+      "oldPrice": 87.83,
+      "newPrice": 91.02,
+      "change": 3.19,
+      "changePercent": 3.63,
+      "changedAt": "2026-12-22T04:55:58.363Z"
+    },
+    {
+      "brandId": "aytemiz",
+      "fuelId": "motorin",
+      "regionId": "tr-52",
+      "districtId": null,
+      "oldPrice": 87.58,
+      "newPrice": 90.82,
+      "change": 3.24,
+      "changePercent": 3.7,
+      "changedAt": "2026-12-22T04:55:58.363Z"
+    },
+    {
+      "brandId": "aytemiz",
+      "fuelId": "motorin",
+      "regionId": "tr-53",
+      "districtId": null,
+      "oldPrice": 87.77,
+      "newPrice": 90.92,
+      "change": 3.15,
+      "changePercent": 3.59,
+      "changedAt": "2026-12-22T04:55:58.363Z"
+    },
+    {
+      "brandId": "aytemiz",
+      "fuelId": "motorin",
+      "regionId": "tr-54",
+      "districtId": null,
+      "oldPrice": 86.55,
+      "newPrice": 89.72,
+      "change": 3.17,
+      "changePercent": 3.66,
+      "changedAt": "2026-12-22T04:55:58.363Z"
+    },
+    {
+      "brandId": "aytemiz",
+      "fuelId": "motorin",
+      "regionId": "tr-55",
+      "districtId": null,
+      "oldPrice": 87.57,
+      "newPrice": 90.82,
+      "change": 3.25,
+      "changePercent": 3.71,
+      "changedAt": "2026-12-22T04:55:58.363Z"
+    },
+    {
+      "brandId": "aytemiz",
+      "fuelId": "motorin",
+      "regionId": "tr-56",
+      "districtId": null,
+      "oldPrice": 88.62,
+      "newPrice": 91.82,
+      "change": 3.2,
+      "changePercent": 3.61,
+      "changedAt": "2026-12-22T04:55:58.363Z"
+    },
+    {
+      "brandId": "aytemiz",
+      "fuelId": "motorin",
+      "regionId": "tr-57",
+      "districtId": null,
+      "oldPrice": 87.63,
+      "newPrice": 90.82,
+      "change": 3.19,
+      "changePercent": 3.64,
+      "changedAt": "2026-12-22T04:55:58.363Z"
+    },
+    {
+      "brandId": "aytemiz",
+      "fuelId": "motorin",
+      "regionId": "tr-58",
+      "districtId": null,
+      "oldPrice": 87.99,
+      "newPrice": 91.22,
+      "change": 3.23,
+      "changePercent": 3.67,
+      "changedAt": "2026-12-22T04:55:58.363Z"
+    },
+    {
+      "brandId": "aytemiz",
+      "fuelId": "motorin",
+      "regionId": "tr-59",
+      "districtId": null,
+      "oldPrice": 86.73,
+      "newPrice": 89.92,
+      "change": 3.19,
+      "changePercent": 3.68,
+      "changedAt": "2026-12-22T04:55:58.363Z"
+    },
+    {
+      "brandId": "aytemiz",
+      "fuelId": "motorin",
+      "regionId": "tr-60",
+      "districtId": null,
+      "oldPrice": 87.63,
+      "newPrice": 90.82,
+      "change": 3.19,
+      "changePercent": 3.64,
+      "changedAt": "2026-12-22T04:55:58.363Z"
+    },
+    {
+      "brandId": "aytemiz",
+      "fuelId": "motorin",
+      "regionId": "tr-61",
+      "districtId": null,
+      "oldPrice": 87.76,
+      "newPrice": 90.92,
+      "change": 3.16,
+      "changePercent": 3.6,
+      "changedAt": "2026-12-22T04:55:58.363Z"
+    },
+    {
+      "brandId": "aytemiz",
+      "fuelId": "motorin",
+      "regionId": "tr-62",
+      "districtId": null,
+      "oldPrice": 88.67,
+      "newPrice": 91.82,
+      "change": 3.15,
+      "changePercent": 3.55,
+      "changedAt": "2026-12-22T04:55:58.363Z"
+    },
+    {
+      "brandId": "aytemiz",
+      "fuelId": "motorin",
+      "regionId": "tr-63",
+      "districtId": null,
+      "oldPrice": 88.17,
+      "newPrice": 91.32,
+      "change": 3.15,
+      "changePercent": 3.57,
+      "changedAt": "2026-12-22T04:55:58.363Z"
+    },
+    {
+      "brandId": "aytemiz",
+      "fuelId": "motorin",
+      "regionId": "tr-64",
+      "districtId": null,
+      "oldPrice": 87.79,
+      "newPrice": 91.02,
+      "change": 3.23,
+      "changePercent": 3.68,
+      "changedAt": "2026-12-22T04:55:58.363Z"
+    },
+    {
+      "brandId": "aytemiz",
+      "fuelId": "motorin",
+      "regionId": "tr-65",
+      "districtId": null,
+      "oldPrice": 88.63,
+      "newPrice": 91.82,
+      "change": 3.19,
+      "changePercent": 3.6,
+      "changedAt": "2026-12-22T04:55:58.363Z"
+    },
+    {
+      "brandId": "aytemiz",
+      "fuelId": "motorin",
+      "regionId": "tr-66",
+      "districtId": null,
+      "oldPrice": 87.69,
+      "newPrice": 90.82,
+      "change": 3.13,
+      "changePercent": 3.57,
+      "changedAt": "2026-12-22T04:55:58.363Z"
+    },
+    {
+      "brandId": "aytemiz",
+      "fuelId": "motorin",
+      "regionId": "tr-67",
+      "districtId": null,
+      "oldPrice": 87.08,
+      "newPrice": 90.22,
+      "change": 3.14,
+      "changePercent": 3.61,
+      "changedAt": "2026-12-22T04:55:58.363Z"
+    },
+    {
+      "brandId": "aytemiz",
+      "fuelId": "motorin",
+      "regionId": "tr-68",
+      "districtId": null,
+      "oldPrice": 87.9,
+      "newPrice": 91.12,
+      "change": 3.22,
+      "changePercent": 3.66,
+      "changedAt": "2026-12-22T04:55:58.363Z"
+    },
+    {
+      "brandId": "aytemiz",
+      "fuelId": "motorin",
+      "regionId": "tr-69",
+      "districtId": null,
+      "oldPrice": 87.79,
+      "newPrice": 91.12,
+      "change": 3.33,
+      "changePercent": 3.79,
+      "changedAt": "2026-12-22T04:55:58.363Z"
+    },
+    {
+      "brandId": "aytemiz",
+      "fuelId": "motorin",
+      "regionId": "tr-70",
+      "districtId": null,
+      "oldPrice": 87.9,
+      "newPrice": 91.12,
+      "change": 3.22,
+      "changePercent": 3.66,
+      "changedAt": "2026-12-22T04:55:58.363Z"
+    },
+    {
+      "brandId": "aytemiz",
+      "fuelId": "motorin",
+      "regionId": "tr-71",
+      "districtId": null,
+      "oldPrice": 87.3,
+      "newPrice": 90.52,
+      "change": 3.22,
+      "changePercent": 3.69,
+      "changedAt": "2026-12-22T04:55:58.363Z"
+    },
+    {
+      "brandId": "aytemiz",
+      "fuelId": "motorin",
+      "regionId": "tr-72",
+      "districtId": null,
+      "oldPrice": 88.58,
+      "newPrice": 91.82,
+      "change": 3.24,
+      "changePercent": 3.66,
+      "changedAt": "2026-12-22T04:55:58.363Z"
+    },
+    {
+      "brandId": "aytemiz",
+      "fuelId": "motorin",
+      "regionId": "tr-73",
+      "districtId": null,
+      "oldPrice": 88.71,
+      "newPrice": 91.92,
+      "change": 3.21,
+      "changePercent": 3.62,
+      "changedAt": "2026-12-22T04:55:58.363Z"
+    },
+    {
+      "brandId": "aytemiz",
+      "fuelId": "motorin",
+      "regionId": "tr-74",
+      "districtId": null,
+      "oldPrice": 87.13,
+      "newPrice": 90.42,
+      "change": 3.29,
+      "changePercent": 3.78,
+      "changedAt": "2026-12-22T04:55:58.363Z"
+    },
+    {
+      "brandId": "aytemiz",
+      "fuelId": "motorin",
+      "regionId": "tr-75",
+      "districtId": null,
+      "oldPrice": 88.1,
+      "newPrice": 91.32,
+      "change": 3.22,
+      "changePercent": 3.65,
+      "changedAt": "2026-12-22T04:55:58.363Z"
+    },
+    {
+      "brandId": "aytemiz",
+      "fuelId": "motorin",
+      "regionId": "tr-76",
+      "districtId": null,
+      "oldPrice": 88.56,
+      "newPrice": 91.82,
+      "change": 3.26,
+      "changePercent": 3.68,
+      "changedAt": "2026-12-22T04:55:58.363Z"
+    },
+    {
+      "brandId": "aytemiz",
+      "fuelId": "motorin",
+      "regionId": "tr-77",
+      "districtId": null,
+      "oldPrice": 86.53,
+      "newPrice": 89.72,
+      "change": 3.19,
+      "changePercent": 3.69,
+      "changedAt": "2026-12-22T04:55:58.363Z"
+    },
+    {
+      "brandId": "aytemiz",
+      "fuelId": "motorin",
+      "regionId": "tr-78",
+      "districtId": null,
+      "oldPrice": 87.14,
+      "newPrice": 90.42,
+      "change": 3.28,
+      "changePercent": 3.76,
+      "changedAt": "2026-12-22T04:55:58.363Z"
+    },
+    {
+      "brandId": "aytemiz",
+      "fuelId": "motorin",
+      "regionId": "tr-79",
+      "districtId": null,
+      "oldPrice": 87.73,
+      "newPrice": 90.92,
+      "change": 3.19,
+      "changePercent": 3.64,
+      "changedAt": "2026-12-22T04:55:58.363Z"
+    },
+    {
+      "brandId": "aytemiz",
+      "fuelId": "motorin",
+      "regionId": "tr-80",
+      "districtId": null,
+      "oldPrice": 87.74,
+      "newPrice": 90.92,
+      "change": 3.18,
+      "changePercent": 3.62,
+      "changedAt": "2026-12-22T04:55:58.363Z"
+    },
+    {
+      "brandId": "aytemiz",
+      "fuelId": "motorin",
+      "regionId": "tr-81",
+      "districtId": null,
+      "oldPrice": 86.72,
+      "newPrice": 89.92,
+      "change": 3.2,
+      "changePercent": 3.69,
+      "changedAt": "2026-12-22T04:55:58.363Z"
+    }
+  ],
   "sources": [
     {
       "brandId": "opet",
-      "ok": true,
+      "ok": false,
+      "error": "fetch failed",
       "count": 164,
-      "regions": 82,
-      "fuels": [
-        "benzin95",
-        "motorin"
-      ],
-      "sourceDate": "19.12.2026",
-      "checkedAt": "2026-12-21T16:53:33.039Z"
+      "stale": true,
+      "checkedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "petrol-ofisi",
-      "ok": true,
+      "ok": false,
+      "error": "fetch failed",
       "count": 246,
-      "regions": 82,
-      "fuels": [
-        "benzin95",
-        "motorin",
-        "lpg"
-      ],
-      "sourceDate": null,
-      "checkedAt": "2026-12-21T16:53:33.039Z"
+      "stale": true,
+      "checkedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "aytemiz",
@@ -26064,20 +26958,15 @@
         "motorin"
       ],
       "sourceDate": null,
-      "checkedAt": "2026-12-21T16:53:33.039Z"
+      "checkedAt": "2026-12-22T04:55:58.363Z"
     },
     {
       "brandId": "shell",
-      "ok": true,
+      "ok": false,
+      "error": "fetch failed",
       "count": 1485,
-      "regions": 82,
-      "fuels": [
-        "benzin95",
-        "motorin",
-        "lpg"
-      ],
-      "sourceDate": "21.12.2026",
-      "checkedAt": "2026-12-21T16:53:33.039Z"
+      "stale": true,
+      "checkedAt": "2026-12-22T04:55:58.363Z"
     }
   ],
   "attribution": [
